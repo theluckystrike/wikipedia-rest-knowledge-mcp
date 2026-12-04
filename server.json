@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/wikipedia-rest-knowledge-mcp",
+  "title": "Wikipedia REST Knowledge MCP",
+  "description": "Wikipedia REST page summaries, related topics, on-this-day events, and featured articles.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/theluckystrike/wikipedia-rest-knowledge-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/wikipedia-rest-knowledge-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wikipedia-rest-knowledge-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}

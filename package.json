@@ -1,0 +1,47 @@
+{
+  "name": "wikipedia-rest-knowledge-mcp",
+  "version": "1.0.1",
+  "description": "Wikipedia REST page summaries, related topics, on-this-day events, and featured articles over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/wikipedia-rest-knowledge-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/wikipedia-rest-knowledge-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/wikipedia-rest-knowledge-mcp/",
+  "bin": {
+    "wikipedia-rest-knowledge-mcp": "src/stdio.js"
+  },
+  "main": "src/stdio.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/server.test.js",
+    "start": "node src/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "wikipedia",
+    "wikimedia",
+    "knowledge-graph",
+    "entity-summary",
+    "on-this-day",
+    "featured-articles",
+    "cloudflare-workers"
+  ]
+}
